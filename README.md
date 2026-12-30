@@ -23,6 +23,7 @@ Me gusta combinar el diseño de arquitectura con la implementación, la revisió
 
 | Proyecto | En qué consiste | Stack |
 | --- | --- | --- |
+| [**RRHH**](https://github.com/estebanyofre/rrhh) | Sistema de gestión de recursos humanos: personal, categorías, faltas, sanciones, vacaciones y liquidación de sueldos. | Next.js, TypeScript, Supabase |
 | [**Boetos**](https://github.com/estebanyofre/boetos) | Asistente de escritorio con avatar 2D, conversación en lenguaje natural y delegación supervisada de tareas a agentes de IA. | Rust, Tauri 2, Svelte, TypeScript |
 | [**Trama Roads**](https://github.com/estebanyofre/Roads) | Biblioteca para diseñar calles y redes viales en el editor de Unity, con herramientas de edición y ejemplos de escenarios. | C#, Unity, URP / HDRP |
 | [**Objetos3D**](https://github.com/estebanyofre/Objetos3D) | Biblioteca de objetos 3D para entornos urbanos, con materiales PBR, niveles de detalle, catálogo web y flujos de importación para Unity. | Blender, Python, C#, Unity |
